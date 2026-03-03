@@ -1,0 +1,78 @@
+from enum import Enum
+from pygame import Rect
+
+class TileAssetEnum(Enum):
+    def __new__(cls, value, *args):
+        obj = object.__new__(cls)
+        obj._value_ = value
+        return obj
+
+    def __init__(self, value: str, rect: Rect):
+        self.rect = rect
+
+class Backgrounds(TileAssetEnum):
+    DEFAULT = 'Default', Rect(416, 96, 32, 32)
+    GRASS = 'Grass', Rect(416, 96, 32, 32)
+    NONE = 'Empty', Rect(96, 32, 32, 32)
+    PORCELAIN = 'Porcelain', Rect(0, 128, 32, 32)
+    STONE = 'Stone', Rect(32, 128, 32, 32)
+    WOOD = 'Wood', Rect(0, 96, 32, 32)
+
+class Overlays(TileAssetEnum):
+    ARMOR = 'Armor', Rect(288, 96, 64, 32)
+    BARRELS = 'Barrels', Rect(32, 256, 64, 64)
+    BED = 'Bed', Rect(448, 0, 32, 96)
+    BLANK_FACE = 'Blank Face', Rect(96, 128, 32, 32)
+    BURNERS_POT = 'Burners Pot', Rect(128, 160, 32, 32)
+    CABINET_FACE = 'Cabinet Face', Rect(64, 128, 32, 32)
+    CHEST = 'Chest', Rect(416, 0, 32, 64)
+    CHESTS = 'Chests', Rect(96, 256, 32, 64)
+    CHIMNEY = 'Chimney', Rect(384, 96, 32, 32)
+    CLOCK = 'Clock', Rect(32, 320, 32, 32)
+    COUNTER_SHELVES = 'Counter Shelves', Rect(96, 160, 32, 32)
+    COUNTERTOP = 'Countertop', Rect(96, 96, 32, 32)
+    CUTTING_BOARD = 'Cutting Board', Rect(64, 160, 32, 32)
+    E_WALL = 'E Wall', Rect(128, 32, 32, 32)
+    EMPTY_BURNERS = 'Empty Burners', Rect(128, 96, 32, 32)
+    EMPTY_SHELFTOP = 'Empty Shelftop', Rect(128, 192, 32, 32)
+    FIREPLACE = 'Fireplace', Rect(352, 160, 32, 32)
+    HELMETS = 'Helmets', Rect(224, 96, 64, 32)
+    IRON_CHIMNEY = 'Iron Chimney', Rect(320, 224, 32, 32)
+    L_BOOKSHELF = 'L Bookshelf', Rect(32, 192, 32, 64)
+    L_DRAWERS = 'L Drawers', Rect(96, 192, 32, 64)
+    L_PANTRY = 'L Pantry', Rect(64, 192, 32, 64)
+    L_PLANT_1 = 'L Plant 1', Rect(0, 448, 32, 64)
+    L_PLANT_2 = 'L Plant 2', Rect(32, 448, 32, 64)
+    L_PLANT_3 = 'L Plant 3', Rect(64, 448, 32, 64)
+    L_S_WARDROBE = 'L S Wardrobe', Rect(160, 96, 32, 96)
+    LIT_IRON_STOVE = 'Lit Iron Stove', Rect(352, 256, 32, 32)
+    LIT_STOVE = 'Lit Stove', Rect(192, 160, 32, 32)
+    N_WALL = 'N Wall', Rect(96, 0, 32, 32)
+    NE_POST = 'NE Post', Rect(32, 32, 32, 32)
+    NONE = 'None', Rect(0, 0, 0, 0)
+    NE_CORNER = 'NE Corner', Rect(128, 0, 32, 32)
+    NW_CORNER = 'NW Corner', Rect(64, 0, 32, 32)
+    NW_POST = 'NW Post', Rect(0, 32, 32, 32)
+    S_BOOKSHELF = 'S Bookshelf', Rect(160, 224, 32, 32)
+    S_DRAWERS = 'S Drawers', Rect(128, 224, 32, 32)
+    S_PANTRY = 'S Pantry', Rect(192, 224, 32, 32)
+    S_PLANT_1 = 'S Plant 1', Rect(0, 416, 32, 32)
+    S_PLANT_2 = 'S Plant 2', Rect(32, 416, 32, 32)
+    S_PLANT_3 = 'S Plant 3', Rect(64, 416, 32, 32)
+    S_S_WARDROBE = 'S S Wardrobe', Rect(192, 96, 32, 64)
+    S_WALL = 'S Wall', Rect(96, 64, 32, 32)
+    SACKS = 'Sacks', Rect(384, 0, 32, 64)
+    SE_CORNER = 'SE Corner', Rect(128, 64, 32, 32)
+    SE_POST = 'SE Post', Rect(32, 64, 32, 32)
+    SHELFTOP_BOOKS = 'Shelftop Books', Rect(224, 192, 32, 32)
+    SHELFTOP_SACKS = 'Shelftop Sacks', Rect(192, 192, 32, 32)
+    SHELFTOP_URN = 'Shelftop Urn', Rect(160, 192, 32, 32)
+    SINK = 'Sink', Rect(64, 96, 32, 32)
+    SW_CORNER = 'SW Corner', Rect(64, 64, 32, 32)
+    SW_POST = 'SW Post', Rect(0, 64, 32, 32)
+    TABLE = 'Table', Rect(416, 64, 32, 32)
+    TUNNEL = 'Tunnel', Rect(0, 0, 32, 32)
+    UNLIT_IRON_STOVE = 'Unlit Iron Stove', Rect(320, 288, 32, 32)
+    UNLIT_STOVE = 'Unlit Stove', Rect(128, 128, 32, 32)
+    W_WALL = 'W Wall', Rect(64, 32, 32, 32)
+    WARDROBE = 'Wardrobe', Rect(0, 192, 32, 64)
